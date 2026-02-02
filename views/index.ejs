@@ -1,0 +1,32 @@
+<main class="home">
+  <header class="hero">
+    <h1>URL Shortener</h1>
+    <p class="tagline">Create short, shareable links with custom slugs and track clicks</p>
+  </header>
+
+  <form id="shorten-form" class="shorten-form">
+    <div class="form-group">
+      <label for="url">Long URL</label>
+      <input type="url" id="url" name="url" placeholder="https://example.com/your-long-url" required>
+      <span class="error" id="url-error"></span>
+    </div>
+    <div class="form-group">
+      <label for="customSlug">Custom slug <span class="optional">(optional)</span></label>
+      <div class="slug-input">
+        <span class="prefix"><%= baseUrl %>/</span>
+        <input type="text" id="customSlug" name="customSlug" placeholder="my-link" pattern="[a-zA-Z0-9_-]+" minlength="2" maxlength="32">
+      </div>
+      <span class="error" id="slug-error"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Shorten URL</button>
+  </form>
+
+  <div id="result" class="result hidden">
+    <p class="result-label">Your short link:</p>
+    <div class="result-url">
+      <input type="text" id="short-url" readonly>
+      <button type="button" id="copy-btn" class="btn btn-secondary">Copy</button>
+    </div>
+    <a id="analytics-link" href="#" class="analytics-link">View analytics</a>
+  </div>
+</main>
