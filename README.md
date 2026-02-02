@@ -73,10 +73,13 @@ This project provides a minimal, deployable solution you can run on your own inf
 
 ## Screenshots
 
-Add screenshots of the home page and analytics dashboard to the `screenshots/` folder:
+### Home Page — Create a short link
 
-- `screenshots/home.png` — Home page with URL input form
-- `screenshots/analytics.png` — Analytics dashboard showing total clicks and daily breakdown
+![Home page with URL input form](screenshots/home.png)
+
+### Analytics — View click statistics
+
+![Analytics dashboard showing total clicks and daily breakdown](screenshots/analytics.png)
 
 ## API
 
